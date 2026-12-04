@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173f35">
+<title>MPI — Memahami Hukum Karma dalam Kehidupan | Kelas VIII</title>
+<style>
+:root{--ink:#18352f;--muted:#60736d;--green:#1d6654;--mint:#e9f5ef;--gold:#f1bd55;--cream:#fbf8ef;--coral:#d96e56;--line:#dce7df;--white:#fff;--shadow:0 12px 34px rgba(26,65,53,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input{font:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{background:linear-gradient(125deg,#143e34,#28745d);color:white;padding:28px 0 34px;position:relative;overflow:hidden}
+header:after{content:"☸";position:absolute;right:7%;top:-45px;font-size:220px;opacity:.08}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.88rem;color:#d5eee2}
+.brand{font-weight:800;letter-spacing:.08em}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;margin:28px 0 12px;max-width:760px}
+header p{max-width:700px;color:#e0f0e8;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.meta span{background:#ffffff18;border:1px solid #ffffff30;padding:7px 12px;border-radius:10px;font-size:.9rem}
+nav{position:sticky;top:0;background:#fffefaee;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line)}
+.navinner{display:flex;gap:6px;overflow:auto;padding:10px 0}.navinner a{white-space:nowrap;text-decoration:none;color:var(--ink);padding:8px 12px;border-radius:9px;font-size:.9rem;font-weight:650}.navinner a:hover,.navinner a:focus{background:var(--mint);outline:none}
+main{padding:26px 0 60px}.section{margin:28px 0;scroll-margin-top:85px}.section-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}.num{flex:0 0 42px;height:42px;border-radius:13px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800}.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.section h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin:2px 0 0}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin:14px 0}.card h3{margin:0 0 8px;font-size:1.15rem}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.callout{background:var(--mint);border-left:4px solid var(--green);padding:14px 17px;border-radius:10px;margin:14px 0}.warm{background:#fff4d9;border-left-color:var(--gold)}.prompt{font-size:1.12rem;font-weight:700}
+.btn{border:0;background:var(--green);color:#fff;padding:11px 17px;border-radius:11px;font-weight:750;cursor:pointer;transition:.15s}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.btn.secondary{background:#eaf2ed;color:var(--green)}.btn.gold{background:#f4c86d;color:#3c3219}.btn:focus-visible,input:focus-visible{outline:3px solid #e6a83d;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.response{font-weight:650;margin-top:10px}.good{color:#16734e}.bad{color:#a74332}
+input[type=text]{width:min(100%,540px);border:1px solid #b9cbc1;border-radius:10px;padding:11px 13px;background:#fff;color:var(--ink)}
+.option{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0;cursor:pointer;background:#fff}.option:hover{background:#f6fbf7}.option input{margin-top:5px;accent-color:var(--green);transform:scale(1.15)}
+.concept{height:100%;border-top:4px solid var(--gold)}.concept .tag{display:inline-block;background:var(--mint);color:var(--green);padding:3px 9px;border-radius:99px;font-size:.78rem;font-weight:800;margin-bottom:8px}
+.diagram{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.diagram div{background:#f5f8f5;border:1px solid var(--line);padding:15px;border-radius:13px;text-align:center}.diagram b{display:block;font-size:1.1rem;color:var(--green)}
+.steps{counter-reset:step;display:grid;gap:10px}.step{display:flex;gap:12px;padding:12px;background:#f8faf8;border-radius:12px}.step:before{counter-increment:step;content:counter(step);width:28px;height:28px;flex:none;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-weight:800}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 15px;background:#fff;margin:9px 0}summary{font-weight:750;cursor:pointer;color:var(--green)}
+.progress{height:9px;background:#e5eee8;border-radius:99px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .3s}
+.quizq{padding:18px 0;border-top:1px solid var(--line)}.quizq:first-child{border-top:0}.quizq p{font-weight:700;margin:0 0 8px}.hint{display:none;background:#fff4d9;padding:12px 14px;border-radius:10px;margin-top:10px;color:#60491b}.hint.show{display:block}.feedback{margin-top:9px;font-weight:700}
+footer{background:#143e34;color:#e5f2eb;padding:24px 0;text-align:center}footer small{color:#b9d5c7}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.diagram{grid-template-columns:1fr}.card{padding:17px}.wrap{padding:0 15px}.topline{align-items:flex-start;flex-direction:column}}
+@media print{nav,.btn{display:none!important}body{background:#fff}.card{box-shadow:none;break-inside:avoid}header{background:#fff;color:#000}header p,.topline{color:#333}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="topline"><span class="brand">☸ MEDIA PEMBELAJARAN INTERAKTIF</span><span class="pill">Pendidikan Agama Buddha dan Budi Pekerti</span></div>
+  <h1>Memahami Hukum Karma dalam Kehidupan</h1>
+  <p>Belajar memahami hubungan antara kehendak, pikiran, ucapan, tindakan, dan akibatnya—lalu menggunakannya untuk mengambil keputusan yang bertanggung jawab.</p>
+  <div class="meta"><span>Kelas VIII · Fase D · Semester Genap</span><span>Problem Based Learning</span><span>3 JP · 120 menit</span></div>
+ </div>
+</header>
+<nav><div class="wrap navinner">
+ <a href="#mulai">Mulai</a><a href="#masalah">Masalah</a><a href="#konsep">Eksplorasi konsep</a><a href="#pbl">Penyelidikan</a><a href="#latihan">Kuis</a><a href="#refleksi">Refleksi</a>
+</div></nav>
+<main class="wrap">
+<section class="section" id="mulai">
+ <div class="section-head"><div class="num">1</div><div><div class="eyebrow">Apersepsi · 10 menit</div><h2>Berhenti sejenak, ingat pengalamanmu</h2></div></div>
+ <div class="card">
+  <p class="prompt">Pernahkah kamu merasakan akibat dari perbuatanmu sendiri?</p>
+  <p class="muted">Misalnya, berkata kasar kepada teman, membantu seseorang, atau memilih jujur meskipun tidak ada yang melihat.</p>
+  <label for="experience"><b>Ceritakan secara singkat satu pengalaman (tidak perlu menyebut nama orang).</b></label><br>
+  <input id="experience" type="text" placeholder="Saya pernah ... lalu akibatnya ...">
+  <div class="row" style="margin-top:12px"><button class="btn" onclick="saveExperience()">Simpan refleksi awal</button><span id="expMsg" class="response" aria-live="polite"></span></div>
+  <div class="callout warm"><b>Pertanyaan pemantik</b><br>1. Apa yang kamu pikirkan setelah merasakan akibat dari perbuatanmu?<br>2. Apakah akibat suatu perbuatan selalu langsung terlihat? Mengapa?</div>
+  <p class="muted">Tujuan belajar: mengevaluasi prinsip hukum karma dan kelahiran kembali dalam membentuk perilaku bertanggung jawab. Kriteria keberhasilan: mampu menjelaskan prinsip hukum karma dalam kehidupan.</p>
+ </div>
+ <div class="card">
+  <h3>Asesmen awal · Benar atau salah?</h3><p class="muted">Pilih jawabanmu. Hasil ini membantu mengenali pemahaman awal, bukan untuk menghakimi.</p>
+  <div id="preQuiz"></div><button class="btn secondary" onclick="checkPre()">Periksa jawaban</button><div id="preResult" class="response" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="section" id="masalah">
+ <div class="section-head"><div class="num">2</div><div><div class="eyebrow">PBL · Orientasi pada masalah</div><h2>Kasus: “Sekali menyontek, apakah masalah selesai?”</h2></div></div>
+ <div class="card">
+  <p>Raka beberapa kali menyontek saat ulangan. Awalnya ia merasa aman karena tidak diketahui guru. Lama-kelamaan ia menjadi takut ketika mengerjakan soal sendiri, kurang percaya diri, dan teman-temannya mulai meragukan kejujurannya. Suatu hari, Raka menyadari kebiasaannya dan ingin berubah.</p>
+  <div class="callout"><b>Tantangan kelompok</b><br>Bagaimana hukum karma membantu Raka memahami akibat perbuatannya dan memilih tindakan yang bertanggung jawab mulai sekarang?</div>
+  <h3>Identifikasi masalah</h3>
+  <div class="grid">
+   <div><label for="q1"><b>1. Apa masalah utama dalam kasus Raka?</b></label><input id="q1" type="text" placeholder="Tuliskan masalahnya..."></div>
+   <div><label for="q2"><b>2. Apa kemungkinan akibat dari kebiasaan tersebut?</b></label><input id="q2" type="text" placeholder="Tuliskan akibatnya..."></div>
+  </div>
+  <p class="muted">Petunjuk: pikirkan akibat bagi diri sendiri, hubungan dengan orang lain, dan kebiasaan yang sedang terbentuk.</p>
+ </div>
+</section>
+
+<section class="section" id="konsep">
+ <div class="section-head"><div class="num">3</div><div><div class="eyebrow">Eksplorasi konsep · Bertahap</div><h2>Pahami konsep inti</h2></div></div>
+ <div class="card">
+  <h3>Apa itu karma?</h3>
+  <p>Dalam ajaran Buddha, <b>karma adalah tindakan yang dilakukan dengan kehendak (cetana) dan kesadaran</b>. Kehendak mendorong seseorang bertindak melalui pikiran, ucapan, dan badan jasmani.</p>
+  <div class="callout">“Kehendak adalah perbuatan (karma). Dengan memiliki kehendak, seseorang melakukan perbuatannya melalui pikiran, ucapan, dan badan jasmani.” — Anguttara Nikāya (sebagaimana dicantumkan dalam modul)</div>
+  <div class="diagram">
+   <div><b>Mano-kamma</b><span>Pikiran</span><br><small>Niat, iri, welas asih</small></div>
+   <div><b>Vacī-kamma</b><span>Ucapan</span><br><small>Jujur, kasar, menghibur</small></div>
+   <div><b>Kāya-kamma</b><span>Perbuatan fisik</span><br><small>Menolong, merusak, berbagi</small></div>
+  </div>
+  <p class="muted">Contoh: ketika melihat teman kesulitan, muncul niat menolong (pikiran), kamu menawarkan bantuan (ucapan), lalu membantu membawa barangnya (tindakan).</p>
+ </div>
+ <div class="grid">
+  <div class="card concept"><span class="tag">Konsep 1</span><h3>Karma berdasarkan waktu berbuah</h3>
+   <details><summary>Ditthadhamma-vedaniya karma</summary><p>Perbuatan yang berbuah dalam kehidupan saat ini.</p></details>
+   <details><summary>Upapajja-vedaniya karma</summary><p>Perbuatan saat ini yang hasilnya berbuah pada kehidupan yang akan datang.</p></details>
+   <details><summary>Aparāpara-vedaniya karma</summary><p>Perbuatan yang berbuah berturut-turut selama kehidupan berlangsung.</p></details>
+   <details><summary>Ahosi karma</summary><p>Perbuatan yang tidak dapat berbuah lagi karena jangka waktu dan kondisi pendukungnya sudah habis.</p></details>
+  </div>
+  <div class="card concept"><span class="tag">Konsep 2</span><h3>Karma berdasarkan kekuatan</h3>
+   <details><summary>Garuka karma</summary><p>Perbuatan yang akibatnya paling besar.</p></details>
+   <details><summary>Āsanna karma</summary><p>Perbuatan atau keadaan batin yang paling kuat menjelang kematian.</p></details>
+   <details><summary>Āciṇṇa karma</summary><p>Perbuatan yang dilakukan terus-menerus hingga menjadi watak atau kebiasaan.</p></details>
+   <details><summary>Kaṭattā karma</summary><p>Perbuatan yang kekuatannya paling ringan.</p></details>
+  </div>
+  <div class="card concept"><span class="tag">Konsep 3</span><h3>Karma berdasarkan fungsi</h3>
+   <details><summary>Janaka karma</summary><p>Berfungsi mendorong kelahiran suatu makhluk.</p></details>
+   <details><summary>Upatthambhaka karma</summary><p>Memperkuat atau menambah janaka karma agar hasilnya menjadi besar.</p></details>
+   <details><summary>Upapīḷaka karma</summary><p>Mengurangi kekuatan janaka karma yang arahnya berlawanan.</p></details>
+   <details><summary>Upaghātaka karma</summary><p>Menghancurkan kekuatan janaka karma.</p></details>
+  </div>
+  <div class="card concept"><span class="tag">Konsep 4</span><h3>Prinsip penting hukum karma</h3>
+   <ul><li>Perbuatan menghasilkan akibat sesuai kualitas moralnya.</li><li>Akibat karma tidak selalu tampak langsung.</li><li>Setiap individu bertanggung jawab atas karmanya sendiri.</li><li>Perubahan batin dan perilaku merupakan bagian penting dalam memperbaiki diri.</li></ul>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Hubungan karma dan kelahiran kembali</h3>
+  <p>Dalam materi modul, karma dijelaskan sebagai sebab yang berkaitan dengan akibat dan kelahiran. Perbuatan yang dilakukan sekarang dapat memiliki hasil pada kehidupan sekarang, kehidupan yang akan datang, atau berulang selama kehidupan berlangsung. Karena itu, seseorang perlu menjaga kehendak, pikiran, ucapan, dan tindakannya.</p>
+  <div class="callout warm"><b>Ingat:</b> hukum karma bukan alasan untuk menyalahkan orang yang sedang mengalami kesulitan. Gunakan pemahaman ini untuk memeriksa tindakan diri sendiri, mengembangkan welas asih, dan membantu sesama.</div>
+ </div>
+</section>
+
+<section class="section" id="pbl">
+ <div class="section-head"><div class="num">4</div><div><div class="eyebrow">PBL · Penyelidikan dan solusi</div><h2>Selidiki, diskusikan, lalu ambil keputusan</h2></div></div>
+ <div class="card">
+  <div class="steps">
+   <div class="step"><div><b>Identifikasi masalah</b><br>Rumuskan dua pertanyaan tentang hubungan kehendak, kebiasaan, dan akibat dalam kasus Raka.</div></div>
+   <div class="step"><div><b>Kumpulkan informasi</b><br>Gunakan penjelasan konsep di atas. Bedakan mana kehendak, pikiran, ucapan, dan tindakan.</div></div>
+   <div class="step"><div><b>Olah informasi</b><br>Kelompokkan contoh karma berdasarkan waktu berbuah, kekuatan, atau fungsinya jika sesuai.</div></div>
+   <div class="step"><div><b>Uji dan presentasikan</b><br>Bandingkan solusi kelompok dengan kelompok lain. Berikan tanggapan secara santun dan berbasis alasan.</div></div>
+   <div class="step"><div><b>Tarik kesimpulan</b><br>Pilih tindakan nyata yang dapat dilakukan Raka untuk membangun kebiasaan jujur.</div></div>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Lembar kerja kelompok digital</h3>
+  <label><b>A. Dua pertanyaan penyelidikan</b></label><input id="invest1" type="text" placeholder="Pertanyaan 1" style="display:block;margin:8px 0"><input id="invest2" type="text" placeholder="Pertanyaan 2" style="display:block;margin:8px 0">
+  <label><b>B. Analisis: apa kaitan kebiasaan menyontek dengan āciṇṇa karma?</b></label><input id="analysis" type="text" placeholder="Jelaskan dengan alasan..." style="display:block;margin:8px 0;width:100%">
+  <label><b>C. Solusi bertanggung jawab untuk Raka</b></label><input id="solution" type="text" placeholder="Tuliskan minimal dua tindakan nyata..." style="display:block;margin:8px 0;width:100%">
+  <label><b>D. Kesimpulan kelompok</b></label><input id="conclusion" type="text" placeholder="Menurut kelompok kami..." style="display:block;margin:8px 0;width:100%">
+  <button class="btn" onclick="printWorksheet()">Cetak / simpan lembar kerja</button>
+  <p class="muted">Gunakan fitur cetak browser dan pilih “Save as PDF” bila ingin menyimpan hasil diskusi.</p>
+ </div>
+</section>
+
+<section class="section" id="latihan">
+ <div class="section-head"><div class="num">5</div><div><div class="eyebrow">Asesmen formatif · Coba dan perbaiki</div><h2>Uji pemahamanmu</h2></div></div>
+ <div class="card">
+  <p>Petunjuk: setiap soal dapat memiliki <b>satu atau lebih jawaban benar</b>. Pilih semua jawaban yang menurutmu tepat, lalu periksa. Jika belum tepat, baca petunjuk dan coba lagi.</p>
+  <div class="progress"><span id="progressBar"></span></div><div id="progressText" class="muted">0 dari 10 soal dikuasai</div>
+  <div id="quiz"></div>
+  <div class="row"><button class="btn secondary" onclick="resetQuiz()">Ulangi semua soal</button><span id="scoreText" class="response" aria-live="polite"></span></div>
+ </div>
+</section>
+
+<section class="section" id="refleksi">
+ <div class="section-head"><div class="num">6</div><div><div class="eyebrow">Penutup · Refleksi bermakna</div><h2>Benih apa yang akan kamu tanam hari ini?</h2></div></div>
+ <div class="card">
+  <p>Memahami hukum karma berarti menyadari bahwa pikiran, ucapan, dan tindakan membawa akibat. Kebiasaan baik dapat membangun kepercayaan, kedamaian, dan hubungan yang harmonis.</p>
+  <label for="commit"><b>Lengkapi kalimat berikut:</b></label>
+  <p class="prompt">“Mulai hari ini, saya akan … karena ….”</p>
+  <input id="commit" type="text" placeholder="Saya akan ... karena ..." style="width:100%">
+  <div class="row" style="margin-top:12px"><button class="btn gold" onclick="saveCommit()">Simpan tekad baik</button><span id="commitMsg" class="response" aria-live="polite"></span></div>
+  <div class="callout"><b>Pesan penutup</b><br>“Sesuai dengan benih yang ditanam, demikianlah buah yang akan dipetik.” Jadikan kesadaran dan kebijaksanaan sebagai panduan untuk memilih tindakan yang bermanfaat.</div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><b>☸ Pendidikan Agama Buddha dan Budi Pekerti · Kelas VIII</b><br><small>Media belajar mandiri dan diskusi kelas. Materi konsep disusun berdasarkan Modul Ajar 8.29 — Memahami Hukum Karma dalam Kehidupan.</small></div></footer>
+<script>
+const preItems=[
+ ["Hukum karma mengajarkan bahwa setiap perbuatan akan menimbulkan akibat.",true],
+ ["Perbuatan baik hanya akan membawa akibat baik di kehidupan selanjutnya, bukan di kehidupan sekarang.",false],
+ ["Bersikap jujur dan membantu teman merupakan contoh perbuatan yang dapat menimbulkan karma baik.",true],
+ ["Hukum karma berarti nasib seseorang sudah ditentukan dan tidak dapat diubah.",false],
+ ["Perkataan, pikiran, dan perbuatan termasuk hal-hal yang dapat memengaruhi hidup seseorang.",true]
+];
+function renderPre(){document.getElementById('preQuiz').innerHTML=preItems.map((q,i)=>`<div class="quizq"><p>${i+1}. ${q[0]}</p><label class="option"><input type="radio" name="pre${i}" value="true"> Benar</label><label class="option"><input type="radio" name="pre${i}" value="false"> Salah</label></div>`).join('')}
+function checkPre(){let n=0,answered=0;preItems.forEach((q,i)=>{let a=document.querySelector(`input[name="pre${i}"]:checked`);if(a){answered++;if((a.value==='true')===q[1])n++}});let el=document.getElementById('preResult');el.textContent=`${answered} dari 5 dijawab. ${n} jawaban tepat. ${answered<5?'Lengkapi dahulu yang belum dijawab.':'Gunakan bagian eksplorasi konsep untuk memperkuat pemahaman.'}`;el.className='response '+(n>=4?'good':'bad')}
+function saveExperience(){document.getElementById('expMsg').textContent=document.getElementById('experience').value.trim()?'Refleksi awal tersimpan pada halaman ini.':'Tuliskan pengalaman singkat terlebih dahulu.'}
+const questions=[
+ {q:"Seorang siswa menolong temannya dengan tulus tanpa mengharapkan pujian. Beberapa waktu kemudian ia merasa lebih tenang dan memiliki banyak teman. Peristiwa ini menunjukkan bahwa hukum karma …",o:["bekerja sebagai hubungan sebab–akibat","hanya berlaku di kehidupan mendatang","dapat berbuah dalam kehidupan sekarang","merupakan hukuman dari pihak luar"],a:[0,2],h:"Perhatikan akibat yang dialami tokoh pada kehidupan sekarang. Karma dalam modul dijelaskan sebagai sebab-akibat, bukan hukuman dari pihak luar.",why:"Akibat perbuatan baik dapat dirasakan dalam kehidupan sekarang dan hukum karma bekerja sebagai hubungan sebab-akibat."},
+ {q:"Berdasarkan ajaran Buddha dalam modul, yang termasuk karma adalah …",o:["perbuatan yang dilakukan tanpa kesadaran","kehendak (cetana) yang disertai niat","tindakan melalui pikiran, ucapan, dan badan jasmani","kejadian alam di luar kendali manusia"],a:[1,2],h:"Kata kunci dalam definisi karma adalah cetana atau kehendak. Ingat tiga saluran tindakan yang disebutkan.",why:"Karma adalah tindakan dengan kehendak (cetana), yang dilakukan melalui pikiran, ucapan, dan badan jasmani."},
+ {q:"Perhatikan tindakan berikut: (1) menyimpan dendam kepada teman, (2) mengucapkan kata-kata kasar, (3) membantu guru dengan sukarela, (4) menyenggol teman secara tidak sengaja. Pasangan yang paling sesuai dengan karma berdasarkan kehendak sadar adalah …",o:["(1) dan (2)","(1) dan (3)","(2) dan (3)","(3) dan (4)"],a:[0],h:"Bandingkan tindakan yang disengaja dengan kejadian yang tidak disengaja. Pilih pasangan yang memuat dua tindakan dengan kehendak.",why:"Pilihan (1) dan (2) menunjukkan kehendak sadar sebagaimana susunan kunci soal pada modul."},
+ {q:"Seorang siswa terbiasa jujur, disiplin, dan rajin belajar sejak lama sehingga membentuk karakter positif. Kebiasaan ini termasuk …",o:["garuka karma","āciṇṇa karma","kaṭattā karma","āsanna karma"],a:[1],h:"Cari jenis karma berdasarkan kekuatan yang dilakukan terus-menerus hingga menjadi watak atau kebiasaan.",why:"Āciṇṇa karma adalah perbuatan yang dilakukan berulang-ulang hingga menjadi kebiasaan atau watak."},
+ {q:"Seorang siswa sering menyontek. Awalnya tidak ketahuan, tetapi kebiasaan itu membuatnya kurang percaya diri dan tidak mandiri. Kasus ini menunjukkan bahwa …",o:["akibat karma selalu langsung terlihat","akibat karma dapat berbuah meskipun tidak segera terlihat","kebiasaan buruk dapat menjadi karma yang kuat","karma hanya berdampak pada orang lain"],a:[1,2],h:"Perhatikan dua hal: akibat tidak selalu tampak seketika, dan tindakan berulang dapat membentuk kebiasaan.",why:"Akibat karma tidak selalu terlihat langsung. Kebiasaan buruk yang terus dilakukan dapat menjadi karma yang kuat."},
+ {q:"Seseorang berbuat baik sekarang dan hasilnya dijelaskan berbuah pada kehidupan yang akan datang. Berdasarkan waktu berbuahnya, ini disebut …",o:["ditthadhamma-vedaniya karma","upapajja-vedaniya karma","aparāpara-vedaniya karma","ahosi karma"],a:[1],h:"Cari istilah untuk perbuatan saat ini yang hasilnya berbuah pada kehidupan yang akan datang.",why:"Upapajja-vedaniya karma adalah perbuatan yang dilakukan saat ini, tetapi hasilnya berbuah pada kehidupan yang akan datang."},
+ {q:"Pernyataan “semua makhluk adalah pemilik karmanya sendiri” bermakna bahwa …",o:["setiap orang bertanggung jawab atas perbuatannya","karma seseorang dapat dihapus oleh orang lain","kebahagiaan dan penderitaan berkaitan dengan tindakan sendiri","karma dapat diwariskan kepada keluarga"],a:[0,2],h:"Makna pernyataan ini berkaitan dengan tanggung jawab pribadi. Hindari pilihan yang menyatakan karma dapat dipindahkan atau diwariskan.",why:"Setiap individu bertanggung jawab atas karmanya sendiri; tindakan sendiri berkaitan dengan akibat yang dialami."},
+ {q:"Seorang siswa rajin, sopan, dan sering membantu. Sikap baik itu memperkuat dan menambah hasil dari perbuatan sebelumnya. Fungsi karma yang dimaksud adalah …",o:["janaka karma","upatthambhaka karma","upapīḷaka karma","upaghātaka karma"],a:[1],h:"Cari fungsi yang memperkuat atau mendukung janaka karma, bukan yang mengurangi atau menghancurkannya.",why:"Upatthambhaka karma berfungsi memperkuat atau menambah janaka karma agar hasilnya menjadi besar."},
+ {q:"Seseorang pernah melakukan kesalahan, lalu menyadari perbuatannya dan sungguh-sungguh berusaha memperbaiki diri. Sikap ini sesuai dengan prinsip bahwa …",o:["karma tidak bisa diubah sama sekali","perubahan batin dan perilaku berperan dalam memperbaiki diri","kesadaran (sati) berperan penting","karma hanya ditentukan oleh masa lalu"],a:[1,2],h:"Fokus pada tindakan yang dilakukan sekarang: menyadari kesalahan, mengembangkan kesadaran, dan mengubah perilaku.",why:"Modul menekankan perubahan batin individu, kesadaran (sati), dan kebijaksanaan (paññā) untuk menyadari tindakan."},
+ {q:"Perilaku yang menunjukkan pemahaman mendalam tentang hukum karma adalah …",o:["berbuat baik hanya karena takut dihukum","berbuat baik karena sadar akan akibatnya","menjaga pikiran, ucapan, dan perbuatan","menyalahkan keadaan atas kesalahan diri"],a:[1,2],h:"Pemahaman mendalam mendorong tanggung jawab dari dalam diri dan menjaga tiga saluran tindakan.",why:"Kesadaran atas akibat tindakan mendorong seseorang menjaga pikiran, ucapan, dan perbuatan."}
+];
+let mastered=new Set(),attempts={};
+function renderQuiz(){document.getElementById('quiz').innerHTML=questions.map((q,i)=>`<div class="quizq" id="qq${i}"><p>${i+1}. ${q.q}</p>${q.o.map((x,j)=>`<label class="option"><input type="checkbox" name="q${i}" value="${j}"> <span>${String.fromCharCode(65+j)}. ${x}</span></label>`).join('')}<div class="row"><button class="btn" onclick="checkQ(${i})">Periksa jawaban</button><span id="fb${i}" class="feedback" aria-live="polite"></span></div><div id="hint${i}" class="hint"><b>Petunjuk belajar:</b> ${q.h}</div></div>`).join('');updateProgress()}
+function checkQ(i){let chosen=[...document.querySelectorAll(`input[name="q${i}"]:checked`)].map(x=>+x.value).sort();let correct=[...questions[i].a].sort();let exact=chosen.length===correct.length&&chosen.every((v,k)=>v===correct[k]);attempts[i]=(attempts[i]||0)+1;let fb=document.getElementById('fb'+i),hint=document.getElementById('hint'+i);if(exact){mastered.add(i);fb.textContent='✓ Tepat! '+questions[i].why;fb.className='feedback good';hint.classList.remove('show');[...document.querySelectorAll(`input[name="q${i}"]`)].forEach(x=>x.disabled=true)}else{fb.textContent='Belum tepat. Coba telaah petunjuk, lalu ubah pilihanmu.';fb.className='feedback bad';hint.classList.add('show')}updateProgress()}
+function updateProgress(){let n=mastered.size;document.getElementById('progressBar').style.width=(n*10)+'%';document.getElementById('progressText').textContent=n+' dari 10 soal dikuasai';document.getElementById('scoreText').textContent=n===10?'Hebat! Semua soal telah dikuasai.':`Terus berlatih: ${n}/10 dikuasai.`}
+function resetQuiz(){mastered.clear();attempts={};renderQuiz()}
+function saveCommit(){let v=document.getElementById('commit').value.trim();document.getElementById('commitMsg').textContent=v?'Tekad baikmu sudah dicatat pada halaman ini. Praktikkan dalam tindakan nyata!':'Tuliskan tekad baikmu terlebih dahulu.'}
+function printWorksheet(){window.print()}
+renderPre();renderQuiz();
+</script>
+</body></html>
